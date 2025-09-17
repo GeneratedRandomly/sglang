@@ -141,7 +141,7 @@ def run_one_case(
         num_prompts=batch_size,
         range_ratio=1.0,
         tokenizer=tokenizer,
-        dataset_path="",
+        dataset_path="/data/nfs/ShareGPT_V3_unfiltered_cleaned_split.json",
         random_sample=True,
         return_text=False,
     )
